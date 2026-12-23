@@ -455,14 +455,14 @@ Apache License 2.0
 If you use SIRIN in your research, please cite our paper, [SIRIN: A Unified Toolkit for Detecting Contextual Hallucinations in Retrieval-Augmented and Memory-Grounded LLM Systems](https://arxiv.org/abs/2608.00033):
 
 ```bibtex
-@misc{belikova2026sirin,
-  title = {{SIRIN}: A Unified Toolkit for Detecting Contextual Hallucinations in Retrieval-Augmented and Memory-Grounded {LLM} Systems},
-  author = {Julia Belikova and Rauf Parchiev and Mikhail Filimonov and Konstantin Polev and Andrey Savchenko and Maksim Makarenko},
-  year = {2026},
-  eprint = {2608.00033},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.AI},
-  url = {https://arxiv.org/abs/2608.00033}
+@misc{belikova2026sirinunifiedtoolkitdetecting,
+      title={SIRIN: A Unified Toolkit for Detecting Contextual Hallucinations in Retrieval-Augmented and Memory-Grounded LLM Systems},
+      author={Julia Belikova and Rauf Parchiev and Mikhail Filimonov and Konstantin Polev and Andrey Savchenko and Maksim Makarenko},
+      year={2026},
+      eprint={2608.00033},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2608.00033},
 }
 ```
 
