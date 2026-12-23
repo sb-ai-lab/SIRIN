@@ -38,6 +38,7 @@ Both tasks are supported at **sequence-level** and **token-level** granularities
     - [Example 4: Judge-Based Detection with LoRA](#example-4-judge-based-detection-with-lora)
     - [Example 5: Judge-Based Detection with API LLM](#example-5-judge-based-detection-with-api-llm)
   - [📄 License](#-license)
+  - [Citation](#citation)
   - [References](#references)
 
 ## 🌟 Key Features
@@ -448,6 +449,22 @@ print(result)
 ## 📄 License
 
 Apache License 2.0
+
+## Citation
+
+If you use SIRIN in your research, please cite our paper, [SIRIN: A Unified Toolkit for Detecting Contextual Hallucinations in Retrieval-Augmented and Memory-Grounded LLM Systems](https://arxiv.org/abs/2608.00033):
+
+```bibtex
+@misc{belikova2026sirin,
+  title = {{SIRIN}: A Unified Toolkit for Detecting Contextual Hallucinations in Retrieval-Augmented and Memory-Grounded {LLM} Systems},
+  author = {Julia Belikova and Rauf Parchiev and Mikhail Filimonov and Konstantin Polev and Andrey Savchenko and Maksim Makarenko},
+  year = {2026},
+  eprint = {2608.00033},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2608.00033}
+}
+```
 
 ## References
 
